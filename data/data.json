@@ -1,0 +1,30 @@
+{
+    "warehouses": {
+        "W1": [0, 0],
+        "W2": [10, 10]
+    },
+
+    "agents": {
+        "A1": [1, 1],
+        "A2": [5, 5],
+        "A3": [8, 8]
+    },
+
+    "packages": [
+        {
+            "id": "P1",
+            "warehouse": "W1",
+            "destination": [2, 3]
+        },
+        {
+            "id": "P2",
+            "warehouse": "W2",
+            "destination": [15, 15]
+        },
+        {
+            "id": "P3",
+            "warehouse": "W1",
+            "destination": [4, 4]
+        }
+    ]
+}
